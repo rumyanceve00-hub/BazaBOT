@@ -4,7 +4,7 @@ import telebot
 from telebot import types
 
 # ================= НАСТРОЙКИ =================
-BOT_TOKEN = os.getenv("9264168718:AAEc0yFbs6SV7J1n4ncMAt-6jt_2aGgGCEM")
+BOT_TOKEN = "9264168718:AAEc0yFbs6SV7J1n4ncMAt-6jt_2aGgGCEM"
 # Укажите Telegram ID тех, кому разрешен доступ (через запятую)
 ALLOWED_USERS = {123456789, 987654321, 1339351763, 1587266809}
 
